@@ -4,7 +4,7 @@ Senior Software Engineer in Brain Station 23 from Bangladesh with 6+ years of ex
 
 I care about building frontends that are fast, accessible, and maintainable. I'm expanding into backend engineering, system design, and AI engineering to build complete products end to end.
 
-> 🏅 **Top 40 contributor to the Angular framework** — 200+ merged PRs, written while working full-time.
+> 🏅 **Top 35 contributor to the Angular framework** — 300+ merged PRs, written while working full-time.
 
 ## What I Do
 
