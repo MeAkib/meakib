@@ -43,8 +43,6 @@ AI products still need great frontends. Streaming answers, chat and agent screen
 
 ## 🟢 Available for Work
 
-
-Need help with a slow Angular application, a version upgrade, or a complex codebase?
 📩 [Let's talk](mailto:akibh805@gmail.com?subject=Work%20with%20Akib)
 
 ## Let's Connect
